@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Agri-ID System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌾 Secure Farmer Digital Identity (Agri-ID)</h1>
+
+<!-- REGISTER -->
+<div class="container" id="registerSection">
+  <h2>Register</h2>
+  <input type="text" id="regName" placeholder="Name">
+  <input type="text" id="regAadhaar" placeholder="Aadhaar">
+  <input type="password" id="regPassword" placeholder="Password">
+  <button onclick="register()">Register</button>
+  <p>Already registered? <button onclick="showLogin()">Login</button></p>
+</div>
+
+<!-- LOGIN -->
+<div class="container hidden" id="loginSection">
+  <h2>Login</h2>
+  <input type="text" id="loginAadhaar" placeholder="Aadhaar">
+  <input type="password" id="loginPassword" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- OTP -->
+<div class="container hidden" id="otpSection">
+  <h2>OTP Verification</h2>
+  <input type="text" id="otpInput" placeholder="Enter OTP">
+  <button onclick="verifyOTP()">Verify OTP</button>
+</div>
+
+<!-- BIOMETRIC -->
+<div class="container hidden" id="biometricSection">
+  <h2>Biometric Verification</h2>
+  <p>Click below to simulate fingerprint scan</p>
+  <button onclick="verifyBiometric()">Verify Biometric</button>
+</div>
+
+<!-- DASHBOARD -->
+<div class="container hidden" id="dashboardSection">
+  <h2>Dashboard</h2>
+  <button onclick="claimSubsidy()">Claim Subsidy</button>
+  <br><br>
+  <button onclick="showCertificate()">Show Digital Certificate</button>
+</div>
+
+<!-- CERTIFICATE -->
+<div class="container hidden" id="certificateSection">
+  <h2>🌾 Digital Farmer Certificate</h2>
+  <p id="certData"></p>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
