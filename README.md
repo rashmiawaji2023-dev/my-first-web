@@ -35,4 +35,4 @@ This project provides a secure digital identity system for farmers using authent
 3. Open index.html in a browser
 
 ## Repository Link
-https://github.com/rashmiawaji2023-dev/my-first-web
+https://github.com/rashmiawaji2023-dev/UB-1096
